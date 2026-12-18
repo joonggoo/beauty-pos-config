@@ -55,12 +55,12 @@
     "com.ecom.order": {
       "min_version": "0.1.0",
       "min_version_code": 1,
-      "latest_version": "0.1.26",
-      "latest_version_code": 27,
+      "latest_version": "0.1.27",
+      "latest_version_code": 28,
       "force_update": false,
-      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-order-0.1.26.apk?sha256=74c89d116bb92008596d8c3fce9979aeed6c812f0eb33584e7833f5f595e8b60&release=keyboard-20261119",
-      "release_notes": "Keep product lists, order actions, and forms visible when the keyboard opens. Supply manual orders also gain category filters, customer search, and a fixed review action.",
-      "published_at": "2026-11-19T10:55:44.721231Z"
+      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-order-0.1.27.apk?sha256=d221cb7abe24b6da48f2f1d5566ffef056663070dcd173834483239f8c26a2f8",
+      "release_notes": "Choose your supplier every time you start a new order. Pick a requested delivery date from a clear, labelled calendar that keeps your selection. Invoices now list every product and quantity on screen and in print.",
+      "published_at": "2026-12-18T16:45:34.040099Z"
     },
     "com.ecom.hrm": {
       "min_version": "0.1.0",
