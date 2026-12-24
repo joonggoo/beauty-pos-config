@@ -85,12 +85,12 @@
     "com.ecom.beauty": {
       "min_version": "0.1.0",
       "min_version_code": 1,
-      "latest_version": "0.1.24",
-      "latest_version_code": 25,
+      "latest_version": "0.1.25",
+      "latest_version_code": 26,
       "force_update": false,
-      "apk_url": "https://github.com/joonggoo/beauty-pos-config/releases/download/beauty-v0.1.24/ecom-beauty-0.1.24.apk",
-      "release_notes": "Show Location automatically from the registered shop address with directions from your current location. Remove map content editing and require verified owner or manager consent before ECOM homepage edits.",
-      "published_at": "2026-10-14T04:43:11.503290Z"
+      "apk_url": "https://github.com/joonggoo/beauty-pos-config/releases/download/beauty-v0.1.25/ecom-beauty-0.1.25.apk?sha256=46ffcd4bd62f41450f123effaefee3796a76a9ae96073ffd63ed1091a0940032",
+      "release_notes": "Payroll and attendance fixes: batch signatures work, one confirmation per signature, clearer messages when an action is refused or offline, menus follow your permissions, attendance before the shop cutover is read-only, and report date calendars are visible on phones.",
+      "published_at": "2026-12-24T08:08:12.986855Z"
     },
     "com.ecom.kiosk": {
       "min_version": "0.1.0",
