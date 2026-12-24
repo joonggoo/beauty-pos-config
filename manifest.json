@@ -55,12 +55,12 @@
     "com.ecom.order": {
       "min_version": "0.1.0",
       "min_version_code": 1,
-      "latest_version": "0.1.28",
-      "latest_version_code": 29,
+      "latest_version": "0.1.29",
+      "latest_version_code": 30,
       "force_update": false,
-      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-order-0.1.28.apk?sha256=6a52d94fb8a8a9307ce831fab4fd8cce1456e250a168c36c799f8eda536c6528",
-      "release_notes": "Deliveries now shows orders that are not ready, offers only valid actions, and loads with Retry. Payroll menus follow permissions. Materials header fits small screens. Recipes can be set for products without a subcategory. Text messages are sent from ECOM Admin or Beauty, no longer from Order or Supply.",
-      "published_at": "2026-12-24T02:10:39.797520Z"
+      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-order-0.1.29.apk?sha256=1b80bd35c8bbfcb256bb963652162bfe3ad86b901b3422e4deacc0ec173f2d98",
+      "release_notes": "The calendars for choosing your own report date range are visible on phones again.",
+      "published_at": "2026-12-24T05:48:55.205640Z"
     },
     "com.ecom.hrm": {
       "min_version": "0.1.0",
@@ -75,12 +75,12 @@
     "com.ecom.supply": {
       "min_version": "0.1.0",
       "min_version_code": 1,
-      "latest_version": "0.1.33",
-      "latest_version_code": 34,
+      "latest_version": "0.1.34",
+      "latest_version_code": 35,
       "force_update": false,
-      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-supply-0.1.33.apk?sha256=63dcad2b496304861fbe6b3ba2f06dbf5edcc182bb8f0004c8f42e7f794a1de0",
-      "release_notes": "Deliveries now shows orders that are not ready, offers only valid actions, and loads with Retry. Payroll menus follow permissions. Materials header fits small screens. Recipes can be set for products without a subcategory. Text messages are sent from ECOM Admin or Beauty, no longer from Order or Supply.",
-      "published_at": "2026-12-24T02:10:39.863730Z"
+      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-supply-0.1.34.apk?sha256=f6d016d2bceaa062b33705309ef893618a585a5aaccce192587d62aea37ab15c",
+      "release_notes": "The calendars for choosing your own report date range are visible on phones again.",
+      "published_at": "2026-12-24T05:48:55.315963Z"
     },
     "com.ecom.beauty": {
       "min_version": "0.1.0",
