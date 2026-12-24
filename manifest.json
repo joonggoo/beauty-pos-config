@@ -65,12 +65,12 @@
     "com.ecom.hrm": {
       "min_version": "0.1.0",
       "min_version_code": 1,
-      "latest_version": "0.1.18",
-      "latest_version_code": 19,
+      "latest_version": "0.1.19",
+      "latest_version_code": 20,
       "force_update": false,
-      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-hrm-0.1.18.apk",
-      "release_notes": "Preserve ER operations during transition. View existing attendance and saved payroll in Workforce, with editing disabled until shop cutover.",
-      "published_at": "2026-11-14T06:28:13.597528Z"
+      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-hrm-0.1.19.apk?sha256=aa25c9240e9f14139dbbb45237a4628a3dad17aece88af11c5a7760915d32104",
+      "release_notes": "Payroll and attendance fixes: batch signatures work, one confirmation per signature, clearer messages when an action is refused or offline, menus follow your permissions, and report date calendars are visible on phones.",
+      "published_at": "2026-12-24T07:19:49.240108Z"
     },
     "com.ecom.supply": {
       "min_version": "0.1.0",
