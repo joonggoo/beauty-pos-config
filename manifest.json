@@ -55,12 +55,12 @@
     "com.ecom.order": {
       "min_version": "0.1.0",
       "min_version_code": 1,
-      "latest_version": "0.1.30",
-      "latest_version_code": 32,
+      "latest_version": "0.1.31",
+      "latest_version_code": 34,
       "force_update": false,
-      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-order-0.1.30.apk?sha256=41b13c3742e4c444ce071f9efb070e578dbf61e17d88819a08e943e5632abc60",
-      "release_notes": "Invoices now show the same unpaid amount on every screen, with credit shown separately.",
-      "published_at": "2026-12-25T11:32:57.459094Z"
+      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-order-0.1.31.apk?sha256=0dae5551f37fdd11011862b9263d95c5dbcaa4f008bc6c70be01398c77da4169",
+      "release_notes": "The invoice list no longer closes with an error while it is being drawn.",
+      "published_at": "2026-12-25T16:06:17.655799Z"
     },
     "com.ecom.hrm": {
       "min_version": "0.1.0",
@@ -75,12 +75,12 @@
     "com.ecom.supply": {
       "min_version": "0.1.0",
       "min_version_code": 1,
-      "latest_version": "0.1.35",
-      "latest_version_code": 37,
+      "latest_version": "0.1.36",
+      "latest_version_code": 39,
       "force_update": false,
-      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-supply-0.1.35.apk?sha256=4672c1f16c9b3038336ea5cb9be8c760d58ff6441a503fb5f8814466601e6581",
-      "release_notes": "Invoices now show the same unpaid amount on every screen, with credit shown separately.",
-      "published_at": "2026-12-25T11:32:57.459094Z"
+      "apk_url": "https://ecomsupports.com/downloads/apps/ecom-supply-0.1.36.apk?sha256=e4a767d38dfe3b414f0efbdb9b96cd627ccb6bf05dea01896e4c62c3df21ea9f",
+      "release_notes": "A payment can no longer be stored twice by accident: an equal payment is refused with its time, and a real second payment has its own button. Voided invoices take no payment, credit is named, and the invoice list no longer closes with an error.",
+      "published_at": "2026-12-25T16:06:17.655799Z"
     },
     "com.ecom.beauty": {
       "min_version": "0.1.0",
